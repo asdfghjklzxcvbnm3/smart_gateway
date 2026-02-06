@@ -16,3 +16,11 @@ app_common_test :test/time_test.c $(app_common) $(log_hed)
 	 - gcc  $^ -o $@ -I app -I thirdparty -Iapp
 	 -./$@
 	 -rm $@
+
+
+
+app_message := app/app_message.h app/app_message.c
+masg_test :test/masg_test.c $(app_message) $(log_hed) $(cJson_hed) $(app_common)
+	 - gcc $^ -o $@ -I app -I thirdparty -Iapp
+	 - ./$@
+	 - rm $@
