@@ -1,7 +1,8 @@
-#include "../thirdparty/log/log.h"
+#include "../../thirdparty/log/log.h"
 
 int main(void)
 {
+    log_set_level(LOG_INFO);
     log_trace("log_trace");
     log_debug("log_debug");
     log_info("log_info");
