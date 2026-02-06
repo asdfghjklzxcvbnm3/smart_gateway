@@ -1,5 +1,5 @@
-#include "../thirdparty/cJson/cJson.h"
-#include "../thirdparty/log/log.h"
+#include "cJson/cJson.h"
+#include "log/log.h"
 #include <stdlib.h>
 
 /**
