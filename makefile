@@ -24,3 +24,8 @@ masg_test :test/masg_test.c $(app_message) $(log_hed) $(cJson_hed) $(app_common)
 	 - gcc $^ -o $@ -I app -I thirdparty -Iapp
 	 - ./$@
 	 - rm $@
+	 
+mqtt_test: test/mqtt_test.c
+	-gcc $^ -o $@ -lpaho-mqtt3c
+	-./$@
+	-rm $@
