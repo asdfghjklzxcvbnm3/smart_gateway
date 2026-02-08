@@ -35,3 +35,11 @@ app_mqtt_test: test/app_mqtt_test.c $(app_mqtt) $(log_hed)
 	-gcc $^ -o $@ -I thirdparty -I app -lpaho-mqtt3c
 	-./$@
 	-rm $@
+
+
+
+app_pool:=app/app_pool.h app/app_pool.c
+app_pool_test: test/app_pool_test.c $(log_hed) $(app_pool)
+	-gcc $^ -o $@  -Ithirdparty/log -Iapp
+	-./$@
+	-rm $@
