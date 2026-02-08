@@ -2,7 +2,9 @@
 #define __APP_BUFFER_H__
 
 #include <pthread.h>
-
+#include "log.h"
+#include "stdlib.h"
+#include "string.h"
 // 小缓冲区
 typedef struct
 {
