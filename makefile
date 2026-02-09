@@ -49,3 +49,10 @@ app_buffer_test: test/app_buffer_test.c $(app_buffer) $(log_hed)
 	-gcc $^ -o $@ -I thirdparty/log -I app
 	-./$@
 	-rm $@
+
+
+app_device:=app/app_device.c app/app_device.h
+app_device_test: test/app_device_test.c $(app_device) $(log_hed) $(app_buffer) $(app_message) $(app_common) $(cJson_hed) $(app_pool) $(app_mqtt)
+	-gcc $^ -o $@  -I thirdparty -I app -lpaho-mqtt3c
+	-./$@
+	-rm $@
